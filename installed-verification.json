@@ -1,0 +1,29 @@
+{
+  "time": "2026-11-15T20:48:54.273240+00:00",
+  "checks": {
+    "boot_completed": true,
+    "selinux_enforcing": true,
+    "magisk_root": true,
+    "playstore_version": true,
+    "playstore_system_privileged": true,
+    "manage_users_granted": true,
+    "install_packages_granted": true,
+    "delete_packages_granted": true,
+    "microg_version_preserved": true,
+    "microg_ce_data_preserved": true,
+    "google_account_present": true,
+    "module_hashes_verified": true,
+    "module_enabled": true,
+    "no_playstore_fatal_after_fix": true,
+    "camera_test_bind_preserved": true
+  },
+  "passed": true,
+  "version": "54.1.11-29 [0] [PR] 1016840738",
+  "module": "/data/adb/modules/m10_phonesky",
+  "google_account_count": 1,
+  "catalog_loaded_observed_in": "playstore-current.png",
+  "full_reboot_tested": false,
+  "framework_restart_tested": true,
+  "package_download_tested": false,
+  "system_image_written": false
+}

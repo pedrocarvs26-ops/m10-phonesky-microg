@@ -1,0 +1,171 @@
+{
+  "module_id": "m10_phonesky",
+  "apk_sha256": "eb44d1c3754fb8c82c60dedccf2228662811e0d821e689e93532dd81b52b962f",
+  "files": {
+    "module.prop": {
+      "bytes": 225,
+      "sha256": "4f006721dab8b24aadf8146344f0505fd0921f597df6effa5b77801c5ec140e8"
+    },
+    "system/etc/permissions/privapp-permissions-m10-phonesky.xml": {
+      "bytes": 2567,
+      "sha256": "0091d8d1a05a1d515e215c10c1fa100c6eed31b2cd55bd392c22ae5c6214812d"
+    },
+    "system/priv-app/Phonesky/Phonesky.apk": {
+      "bytes": 112207872,
+      "sha256": "eb44d1c3754fb8c82c60dedccf2228662811e0d821e689e93532dd81b52b962f"
+    },
+    "system/priv-app/Phonesky/lib/arm/libandroidx.graphics.path.so": {
+      "bytes": 8464,
+      "sha256": "05a9915e9a99a5fdd2db8815cf094f611530f496040699e10a82c0ad1434a823"
+    },
+    "system/priv-app/Phonesky/lib/arm/libapkanalysis.so": {
+      "bytes": 612152,
+      "sha256": "60e9dc402cfa6084232ebc2a6df05cfbf17157d6f48cd9e5546dce0dd7dd412b"
+    },
+    "system/priv-app/Phonesky/lib/arm/libbrotli.so": {
+      "bytes": 52124,
+      "sha256": "8a0ec7a514af0b94c507eab8222b1cc58004681b34647d90f6f6a5bf3f67d277"
+    },
+    "system/priv-app/Phonesky/lib/arm/libcronet.158.0.8127.22.so": {
+      "bytes": 4407536,
+      "sha256": "b9933412c8544f19a175d6618e70886b5786e7cb7618a7ec5d2e6a9acc4e9f09"
+    },
+    "system/priv-app/Phonesky/lib/arm/libdatastore_shared_counter.so": {
+      "bytes": 5864,
+      "sha256": "59a012cc84a626d52786eb91d12c94fc0be3088dc3bf3ca3ef2b1f4c63e7ef46"
+    },
+    "system/priv-app/Phonesky/lib/arm/libmappedcountercacheversionjni.so": {
+      "bytes": 5920,
+      "sha256": "4c5032e22f150ea95b27df0470bc175c8d1eb7fb1dad0dac6043354779fd2a73"
+    },
+    "system/priv-app/Phonesky/lib/arm/libmedia3EffectJNI.so": {
+      "bytes": 10316,
+      "sha256": "06145d4716bc5abf9548b4a1f8b286f1c2b0a4d7aca5ba1a17f4de5df4a40c2d"
+    },
+    "system/priv-app/Phonesky/lib/arm/libphonesky_data_loader.so": {
+      "bytes": 23004,
+      "sha256": "2c0172eb55105938f1e26d53dd9b58a9d143978c74001bd2f3f04a5e81c3ba2d"
+    },
+    "system/priv-app/Phonesky/lib/arm/libtensorflowlite_jni.so": {
+      "bytes": 664656,
+      "sha256": "72097f403e99c5debd657bdf824ac2aa8a350d1896340aa53dc8804ff6d2c81d"
+    },
+    "system/priv-app/Phonesky/lib/arm/libzucchini.so": {
+      "bytes": 107456,
+      "sha256": "95c50d016f39e1b896ebd6c5c0a71c34d1a0e7ddd65a22c41ddae478013c5d03"
+    },
+    "system/priv-app/Phonesky/lib/arm/libzwrapper.so": {
+      "bytes": 30868,
+      "sha256": "185fd6b488d1cb2c6251c155cbb423053ad493cd6796cce1c4523969749e9ee3"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libandroidx.graphics.path.so": {
+      "bytes": 10320,
+      "sha256": "da25a18de15609760e53c15179edc709648ea67313471c3550f8eb66085301e5"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libapkanalysis.so": {
+      "bytes": 1001376,
+      "sha256": "169fd0587fecc1a308d433ed1b164a08ce4695ff83c31ddf668420b417e5fcbc"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libbrotli.so": {
+      "bytes": 87184,
+      "sha256": "ddd915cc5afe4ec4a8730a470370a175faed29e27aac9c5f2163e8b232bfbb5e"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libcronet.158.0.8127.22.so": {
+      "bytes": 7392208,
+      "sha256": "92e34edfbc73e7d3ba1245655a815a709071fff24684542c0383ba1d0f044703"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libdatastore_shared_counter.so": {
+      "bytes": 10376,
+      "sha256": "11bd2537cc881528f7a249a74e42b87ff779ef99617b7cb93146ae9c1866a2d6"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libmappedcountercacheversionjni.so": {
+      "bytes": 19208,
+      "sha256": "857b01ef6783a4acb46a7feafa98cabcf6b2a725c85a8d832bb3a7520f1ab2ee"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libmedia3EffectJNI.so": {
+      "bytes": 19416,
+      "sha256": "d2daba4d2e3842a09e553ca93286bcb6191139cca84ce493c164644bf0c050b8"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libphonesky_data_loader.so": {
+      "bytes": 36568,
+      "sha256": "29f01840feaf1e3cb259cfc86b577912cfcc0c7583e59fc52e16135e58545a68"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libtensorflowlite_jni.so": {
+      "bytes": 1081200,
+      "sha256": "90545a26e296478b8058e2ffb152c897f268c93a77f18c562bbf6e99a95b9e4e"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libzucchini.so": {
+      "bytes": 189792,
+      "sha256": "c28a15a98f1505285e662e1280de6d2484717fd6eaeaa9a521c81560094793d1"
+    },
+    "system/priv-app/Phonesky/lib/arm64/libzwrapper.so": {
+      "bytes": 52144,
+      "sha256": "75c8c63872de4689d8e3d1690463adac99630e637c527ccd89c92da3661ab364"
+    }
+  },
+  "permissions_allowed": [
+    "android.permission.ACCESS_DOWNLOAD_MANAGER",
+    "android.permission.ACCESS_DOWNLOAD_MANAGER_ADVANCED",
+    "android.permission.ALLOCATE_AGGRESSIVE",
+    "android.permission.BACKUP",
+    "android.permission.BATTERY_STATS",
+    "android.permission.CHANGE_COMPONENT_ENABLED_STATE",
+    "android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST",
+    "android.permission.CHANGE_OVERLAY_PACKAGES",
+    "android.permission.CLEAR_APP_CACHE",
+    "android.permission.CONNECTIVITY_INTERNAL",
+    "android.permission.DELETE_PACKAGES",
+    "android.permission.DUMP",
+    "android.permission.FORCE_STOP_PACKAGES",
+    "android.permission.GET_ACCOUNTS_PRIVILEGED",
+    "android.permission.GET_APP_OPS_STATS",
+    "android.permission.INSTALL_PACKAGES",
+    "android.permission.INTERACT_ACROSS_USERS",
+    "android.permission.LOADER_USAGE_STATS",
+    "android.permission.MANAGE_ROLLBACKS",
+    "android.permission.MANAGE_USERS",
+    "android.permission.OVERRIDE_COMPAT_CHANGE_CONFIG_ON_RELEASE_BUILD",
+    "android.permission.PACKAGE_USAGE_STATS",
+    "android.permission.READ_RUNTIME_PROFILES",
+    "android.permission.REAL_GET_TASKS",
+    "android.permission.REBOOT",
+    "android.permission.SEND_DEVICE_CUSTOMIZATION_READY",
+    "android.permission.SEND_SAFETY_CENTER_UPDATE",
+    "android.permission.START_ACTIVITIES_FROM_BACKGROUND",
+    "android.permission.STATUS_BAR",
+    "android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME",
+    "android.permission.UPDATE_DEVICE_STATS",
+    "android.permission.WRITE_SECURE_SETTINGS",
+    "com.android.permission.USE_INSTALLER_V2"
+  ],
+  "permissions_denied": [
+    "android.permission.PACKAGE_VERIFICATION_AGENT",
+    "android.permission.READ_PRIVILEGED_PHONE_STATE",
+    "android.permission.SEND_SMS_NO_CONFIRMATION"
+  ],
+  "embedded_native_libraries": [
+    "system/priv-app/Phonesky/lib/arm64/libandroidx.graphics.path.so",
+    "system/priv-app/Phonesky/lib/arm64/libapkanalysis.so",
+    "system/priv-app/Phonesky/lib/arm64/libbrotli.so",
+    "system/priv-app/Phonesky/lib/arm64/libcronet.158.0.8127.22.so",
+    "system/priv-app/Phonesky/lib/arm64/libdatastore_shared_counter.so",
+    "system/priv-app/Phonesky/lib/arm64/libmappedcountercacheversionjni.so",
+    "system/priv-app/Phonesky/lib/arm64/libmedia3EffectJNI.so",
+    "system/priv-app/Phonesky/lib/arm64/libphonesky_data_loader.so",
+    "system/priv-app/Phonesky/lib/arm64/libtensorflowlite_jni.so",
+    "system/priv-app/Phonesky/lib/arm64/libzucchini.so",
+    "system/priv-app/Phonesky/lib/arm64/libzwrapper.so",
+    "system/priv-app/Phonesky/lib/arm/libandroidx.graphics.path.so",
+    "system/priv-app/Phonesky/lib/arm/libapkanalysis.so",
+    "system/priv-app/Phonesky/lib/arm/libbrotli.so",
+    "system/priv-app/Phonesky/lib/arm/libcronet.158.0.8127.22.so",
+    "system/priv-app/Phonesky/lib/arm/libdatastore_shared_counter.so",
+    "system/priv-app/Phonesky/lib/arm/libmappedcountercacheversionjni.so",
+    "system/priv-app/Phonesky/lib/arm/libmedia3EffectJNI.so",
+    "system/priv-app/Phonesky/lib/arm/libphonesky_data_loader.so",
+    "system/priv-app/Phonesky/lib/arm/libtensorflowlite_jni.so",
+    "system/priv-app/Phonesky/lib/arm/libzucchini.so",
+    "system/priv-app/Phonesky/lib/arm/libzwrapper.so"
+  ],
+  "microg_replaced": false
+}

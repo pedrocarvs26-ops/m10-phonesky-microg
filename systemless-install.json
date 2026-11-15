@@ -1,0 +1,13 @@
+{
+  "time": "2026-11-15T20:45:32.810944+00:00",
+  "module": "/data/adb/modules/m10_phonesky",
+  "live_mounts": [
+    "/system/priv-app",
+    "/system/etc/permissions"
+  ],
+  "apk_sha256": "eb44d1c3754fb8c82c60dedccf2228662811e0d821e689e93532dd81b52b962f",
+  "module_files_verified": 25,
+  "original_permission_files_verified": true,
+  "system_partition_written": false,
+  "requires_framework_restart": true
+}

@@ -1,0 +1,17 @@
+{
+  "device": "170221205620116",
+  "boot_completed": true,
+  "selinux": "Enforcing",
+  "magisk": "31.1",
+  "module": "m10_phonesky",
+  "module_automatically_mounted": true,
+  "playstore_system_privileged": true,
+  "manage_users_granted": true,
+  "install_packages_granted": true,
+  "playstore_version_after_self_update": "54.1.11-31 [0] [PR] 1016840738",
+  "playstore_version_code": 85411130,
+  "crash_buffer_empty_on_inspection": true,
+  "user_confirmation": "agora abriu normal, acho que só não tava responsivo",
+  "additional_fix_needed": false,
+  "passed": true
+}

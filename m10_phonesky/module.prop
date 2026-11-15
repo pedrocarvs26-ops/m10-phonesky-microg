@@ -1,0 +1,6 @@
+id=m10_phonesky
+name=M10 Play Store for microG
+version=54.1.11-29
+versionCode=85411120
+author=Local SO0G integration
+description=Original signed Google Play Store with Android 13 privileged permissions; uses existing microG.

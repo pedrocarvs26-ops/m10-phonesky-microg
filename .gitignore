@@ -1,0 +1,17 @@
+# Keep integration sources and verification summaries; APKs and device logs
+# remain beside the repository as local artifacts.
+*
+!.gitignore
+!README.md
+!build-module.py
+!install-systemless.py
+!module-manifest.json
+!installed-verification.json
+!reboot-verification.json
+!systemless-install.json
+!m10_phonesky/
+!m10_phonesky/module.prop
+!m10_phonesky/system/
+!m10_phonesky/system/etc/
+!m10_phonesky/system/etc/permissions/
+!m10_phonesky/system/etc/permissions/privapp-permissions-m10-phonesky.xml
