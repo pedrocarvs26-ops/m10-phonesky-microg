@@ -1,5 +1,8 @@
 # Play Store com microG — SO0G LOS20
 
+Repositório GitLab: https://gitlab.com/cark1245/m10-phonesky-microg
+(privado; branches `main` e `m10-phonesky-20261115`).
+
 Solicitação: instalar a Play Store no tablet com microG existente.
 Serial: 170221205620116. Android 13, Magisk31.1, SELinux Enforcing.
 
